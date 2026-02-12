@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Halaman Utama</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      background: linear-gradient(135deg, #ffe6f0 0%, #fff7e6 100%);
+      color: #333;
+    }
+    .card {
+      text-align: center;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+      background: rgba(255,255,255,0.9);
+      max-width: 420px;
+      width: 90%;
+    }
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 12px 28px;
+      border-radius: 999px;
+      background: linear-gradient(90deg,#ff6b9a,#ff9bb2);
+      color: white;
+      font-weight: 600;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      font-size: 18px;
+    }
+    .btn:active { transform: translateY(1px); }
+    h1 { margin: 0 0 8px 0; font-size: 28px; }
+    p { margin: 0; color: #666; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Untukmu</h1>
+    <p>Tekan tombol di bawah ini untuk pesan spesial</p>
+    <button id="sayangBtn" class="btn">PENCET AJA</button>
+  </div>
+
+  <script>
+    document.getElementById('sayangBtn').addEventListener('click', function() {
+      // Navigasi ke halaman kedua
+      window.location.href = 'valentine.html';
+    });
+  </script>
+</body>
+</html>
